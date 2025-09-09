@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\ConfigurationDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\ConfigurationDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Model\\RM99227_Produtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Model\\RM99227_Fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Model\\RM99227_Pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\20250907002502_Inicial.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\Migrations\\20250907002502_Inicial.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\CheckPoint.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CheckPoint.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\20250907002502_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\Migrations\\20250907002502_Inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\ConfigurationDbModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Database\\Migrations\\ConfigurationDbModelSnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\CheckPoint\\obj\\CheckPoint.csproj.EntityFrameworkCore.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CheckPoint\\obj\\CheckPoint.csproj.EntityFrameworkCore.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250907002502_Inicial.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\20250907002502_Inicial.Designer.cs",
+              "RelativeDocumentMoniker": "Database\\Migrations\\20250907002502_Inicial.Designer.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\20250907002502_Inicial.Designer.cs",
+              "RelativeToolTip": "Database\\Migrations\\20250907002502_Inicial.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:17:00.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RM99227_Fornecedor.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Fornecedor.cs",
+              "RelativeDocumentMoniker": "Model\\RM99227_Fornecedor.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Fornecedor.cs",
+              "RelativeToolTip": "Model\\RM99227_Fornecedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:14:04.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CheckPoint.csproj",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\CheckPoint.csproj",
+              "RelativeDocumentMoniker": "CheckPoint.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\CheckPoint.csproj",
+              "RelativeToolTip": "CheckPoint.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-09T00:13:56.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:12:11.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ConfigurationDb.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\ConfigurationDb.cs",
+              "RelativeDocumentMoniker": "Database\\ConfigurationDb.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\ConfigurationDb.cs",
+              "RelativeToolTip": "Database\\ConfigurationDb.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:18:24.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RM99227_Produtos.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Produtos.cs",
+              "RelativeDocumentMoniker": "Model\\RM99227_Produtos.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Produtos.cs",
+              "RelativeToolTip": "Model\\RM99227_Produtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:14:47.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RM99227_Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Pedido.cs",
+              "RelativeDocumentMoniker": "Model\\RM99227_Pedido.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Model\\RM99227_Pedido.cs",
+              "RelativeToolTip": "Model\\RM99227_Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:14:51.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20250907002502_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\20250907002502_Inicial.cs",
+              "RelativeDocumentMoniker": "Database\\Migrations\\20250907002502_Inicial.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\20250907002502_Inicial.cs",
+              "RelativeToolTip": "Database\\Migrations\\20250907002502_Inicial.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:16:59.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfigurationDbModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\ConfigurationDbModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Database\\Migrations\\ConfigurationDbModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\Database\\Migrations\\ConfigurationDbModelSnapshot.cs",
+              "RelativeToolTip": "Database\\Migrations\\ConfigurationDbModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T00:18:10.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheckPoint.csproj.EntityFrameworkCore.targets",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\CheckPoint\\obj\\CheckPoint.csproj.EntityFrameworkCore.targets",
+              "RelativeDocumentMoniker": "CheckPoint\\obj\\CheckPoint.csproj.EntityFrameworkCore.targets",
+              "ToolTip": "C:\\Users\\labsfiap\\Desktop\\CheckPoint-2-csharp-FIAP\\CheckPoint\\obj\\CheckPoint.csproj.EntityFrameworkCore.targets",
+              "RelativeToolTip": "CheckPoint\\obj\\CheckPoint.csproj.EntityFrameworkCore.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-09T00:18:46.336Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
